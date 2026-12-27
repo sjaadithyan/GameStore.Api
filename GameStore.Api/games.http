@@ -1,0 +1,33 @@
+GET http://localhost:5146/games
+
+###
+
+GET http://localhost:5146/games/4
+
+###
+
+POST http://localhost:5146/games
+Content-Type: application/json
+
+{
+    "name": "Assassin's Creed: Brotherhood",
+    "genre": "Action-Adventure",
+    "price": 799.99,
+    "releaseDate": "2010-11-16"
+}
+
+###
+
+PUT http://localhost:5146/games/1
+Content-Type: application/json
+
+{
+    "name": "Call Of Duty: Black Ops",
+    "genre": "First-person shooter",
+    "price": 799.99,
+    "releaseDate": "2010-11-09"
+}
+
+###
+
+DELETE http://localhost:5146/games/1
