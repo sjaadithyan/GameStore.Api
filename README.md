@@ -21,16 +21,22 @@ Version Control: Git
 📁 Project Structure
 GameStore/
 │
+├── Data/
+│   └── Migrations/
+│   └── DataExtensions.cs
+│   └── GameStoreContext.cs
+|
 ├── Dtos
+│   └── CreateGameDto.cs
+│   └── GameDto.cs
+│   └── UpdateGameDto.cs
 │
+├── Endpoimts
+│   └──GameEndpoints.cs
+|
 ├── Models/
 │   └── Game.cs
 │   └── Genre.cs
-│
-├── Data/
-│   └── Migrations
-│
-├── Endpoimts
 │
 ├── Properties/
 │
